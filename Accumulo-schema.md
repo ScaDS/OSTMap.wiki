@@ -22,7 +22,7 @@ Row from RawTwitterData:
 
 leads to: 
 
-Rows in Termindex:
+Rows in TermIndex:
 ```
 #apacheaccumulo text:rowkeyX
 #apacheflink text:rowkeyX
