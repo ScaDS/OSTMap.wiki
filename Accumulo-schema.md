@@ -19,3 +19,17 @@ In addition we maintain a term index:
 Row from RawTwitterData:
 
 `rowkeyX t:[] {user:"user1",text:"A tweet about #ApacheAccumulo and #ApacheFlink",...}`
+
+leads to: 
+
+Rows in Termindex:
+```
+#apacheaccumulo text:rowkeyX
+#apacheflink text:rowkeyX
+about text:rowkeyX
+and text:rowkeyX
+apacheaccumulo text:rowkeyX
+apacheflink text:rowkeyX
+tweet text:rowkeyX
+user1 user:rowkeyX
+```
