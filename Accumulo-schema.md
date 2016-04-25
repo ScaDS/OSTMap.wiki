@@ -33,3 +33,5 @@ apacheflink text:rowkeyX
 tweet text:rowkeyX
 user1 user:rowkeyX
 ```
+
+So a search for "apacheflink" with columnfamily "text" would return all rows (rowkeyX) with tweets containing "apacheflink".
