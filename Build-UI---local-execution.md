@@ -25,3 +25,4 @@
 ### local execution 
 - needed to prevent SOP error, see [stackoverflow](http://stackoverflow.com/questions/6653825/error-access-to-restricted-uri-denied)
 - solved by using a local http server like mentioned here: [stackoverflow answer](http://stackoverflow.com/a/14540048/2332210)
+ - `python -m SimpleHTTPServer`
