@@ -10,7 +10,8 @@
 
 ### Dependencies 
 (These are resolved by bower)
-  "dependencies": {
+<code>
+
     "angular": "~1.4.0",
     "angular-route": "~1.4.0",
     "jquery": "1.9.1 - 2",
@@ -18,4 +19,5 @@
     "leaflet": "^0.7.7",
     "ui-leaflet": "^1.0.0",
     "angular-ui-layout": "^1.4.2"
-  }
+
+</code>
