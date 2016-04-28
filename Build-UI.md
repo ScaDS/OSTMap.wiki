@@ -8,7 +8,7 @@
 3. <code>cd $PROJECT_ROOT/site/</code>
 4. <code>bower install</code>
 
-### Dependencies 
+### Bower Dependencies 
 (These are resolved by bower)
 <code>
 
