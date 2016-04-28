@@ -1,4 +1,4 @@
 Welcome to the OSTMap wiki!
 
 - [data schema](https://github.com/IIDP2016/OSTMap/wiki/Accumulo-schema)
-- [build ui](https://github.com/IIDP/OSTMap/wiki/Build-UI)
+- [build ui](https://github.com/IIDP/OSTMap/wiki/Build-UI---local-execution)
