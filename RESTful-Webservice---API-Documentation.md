@@ -17,6 +17,7 @@ Response:
 * type: application/json
 * content: a json array containing matched tweets as json object, one per line
 
+## Search tweets by geographical bounding box and time period
 ### Path: /geotemporalsearch
 
 HTTP-Method: GET
