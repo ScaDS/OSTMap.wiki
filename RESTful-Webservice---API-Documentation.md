@@ -31,9 +31,9 @@ Query-Parameters:
 
 * **bbwest**: the western longitude for the bounding box to search 
 
-* **tstart** : the start point of the search time period in ms (POSIX)
+* **tstart** : the start point of the search time period in s (unix time)
 
-* **tend**: the end point of the search time period in ms (POSIX)
+* **tend**: the end point of the search time period in s (unix time)
 
 Example: http://localhost:8080/geotemporalsearch?bbnorth=10.123&bbsouth=-10.456&bbeast=-30.789&bbwest=30.123&tstart=1461942000000&tend=1461967200000
 
