@@ -2,7 +2,7 @@
 This is the documentation of OSTMap's RESTful webservice.
 
 ## Search tweets by token and fields
-### Path: /tokensearch
+### Path: /api/tokensearch
 
 HTTP-Method: GET
 
@@ -18,7 +18,7 @@ Response:
 * content: a json array containing matched tweets as json object, one per line
 
 ## Search tweets by geographical bounding box and time period
-### Path: /geotemporalsearch
+### Path: /api/geotemporalsearch
 
 HTTP-Method: GET
 
