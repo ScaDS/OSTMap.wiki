@@ -18,7 +18,7 @@ In addition we maintain a term index:
 
 Row from RawTwitterData:
 
-`rowkeyX t:[] {user:"user1",text:"A tweet about #ApacheAccumulo and #ApacheFlink",...}`
+```rowkeyX t:[] {text:"A tweet about #ApacheAccumulo and #ApacheFlink", user:{name:"user1", screen_name:"u1scr",...}...}```
 
 leads to: 
 
@@ -31,7 +31,8 @@ and text:rowkeyX
 apacheaccumulo text:rowkeyX
 apacheflink text:rowkeyX
 tweet text:rowkeyX
-user1 user:rowkeyX
+user1 name:rowkeyX
+u1scr screen_name:rowkeyX
 ```
 
 So a search for "apacheflink" with columnfamily "text" would return all rows (rowkeyX) with tweets containing "apacheflink".
