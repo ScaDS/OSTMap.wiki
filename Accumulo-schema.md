@@ -18,7 +18,7 @@ In addition we maintain a term index:
 
 Row from RawTwitterData:
 
-```rowkeyX t:[] {text:"A tweet about #ApacheAccumulo and #ApacheFlink", user:{name:"user1", screen_name:"u1scr",...}...}```
+```rowkeyX t:[] {text:"A tweet about #ApacheAccumulo and #ApacheFlink", user:{name:"user1", screen_name:"u1scr",...},...}```
 
 leads to: 
 
