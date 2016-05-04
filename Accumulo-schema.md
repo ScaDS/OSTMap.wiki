@@ -12,13 +12,13 @@ In addition we maintain a term index:
 
 | Row | Column Family | Column Qualifier | Value |
 | --- | --- | --- | --- |
-| term | field | row | - |
+| term | field | row | frequency of term as string if > 1 |
 
 **Example:**
 
 Row from RawTwitterData:
 
-```rowkeyX t:[] {text:"A tweet about #ApacheAccumulo and #ApacheFlink", user:{name:"user1", screen_name:"u1scr",...},...}```
+```rowkeyX t:[] {text:"A tweet about #ApacheAccumulo and #ApacheFlink and", user:{name:"user1", screen_name:"u1scr",...},...}```
 
 leads to: 
 
@@ -27,7 +27,7 @@ Rows in TermIndex:
 #apacheaccumulo text:rowkeyX
 #apacheflink text:rowkeyX
 about text:rowkeyX
-and text:rowkeyX
+and text:rowkeyX 2
 apacheaccumulo text:rowkeyX
 apacheflink text:rowkeyX
 tweet text:rowkeyX
