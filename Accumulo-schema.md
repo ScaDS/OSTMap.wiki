@@ -31,8 +31,8 @@ and text:rowkeyX 2
 apacheaccumulo text:rowkeyX
 apacheflink text:rowkeyX
 tweet text:rowkeyX
-user1 name:rowkeyX
-u1scr screen_name:rowkeyX
+user1 user:rowkeyX
+u1scr user:rowkeyX
 ```
 
 So a search for "apacheflink" with columnfamily "text" would return all rows (rowkeyX) with tweets containing "apacheflink".
