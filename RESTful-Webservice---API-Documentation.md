@@ -6,7 +6,7 @@ This is the documentation of OSTMap's RESTful webservice.
 
 HTTP-Method: GET
 
-Query-Parameters:
+Query-Parameters (all required):
 * **field** : a comma seperated list of json fields to search in
 
 * **token**: the token to search for 
@@ -22,7 +22,7 @@ Response:
 
 HTTP-Method: GET
 
-Query-Parameters:
+Query-Parameters (all required):
 * **bbnorth** : the northern latitude for the bounding box to search 
 
 * **bbsouth**: the southern latitude for the bounding box to search 
