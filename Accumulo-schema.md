@@ -14,6 +14,8 @@ Row from RawTwitterData:
 ```rowkeyX t:[] {text:"A tweet about #ApacheAccumulo and #ApacheFlink and", user:{name:"user1", screen_name:"u1scr",...},...}```
 
 
+
+
 **Table: TermIndex**
 
 | Row | Column Family | Column Qualifier | Value |
@@ -38,6 +40,10 @@ u1scr user:rowkeyX
 
 Currently we are working on writing into a third table called _TweetFrequency_. It will provide information about the tweet frequency per language and has the following schema:
 
+
+
+
+
 **Table: TweetFrequency**
 
 | Row | Column Family | Column Qualifier | Value |
@@ -53,3 +59,13 @@ Explanation of the entries:
 
 **tweet-count** is an int-value which refers to the number of tweets of this language per window
 
+
+
+**Example:**
+
+                  201605051430    en    -     3                    
+
+now there are 5 new incoming english tweets during the next minute so it'll be:  
+
+                  201605051430    en    -     3       
+                  201605051431    en    -     8       
