@@ -1,4 +1,4 @@
-Currently all data is written to table: _RawTwitterData_.
+Currently all data is written into two tables: _RawTwitterData_ and _TermIndex_. 
 
 **Table: RawTwitterData**
 
@@ -6,13 +6,6 @@ Currently all data is written to table: _RawTwitterData_.
 | --- | --- | --- | --- |
 | 12 byte: 8 byte timestamp (seconds since 1970) and 4 byte murmur2_32 hash of tweet | 1 byte "t" | - | raw json |
 
-In addition we maintain a term index:
-
-**Table: TermIndex**
-
-| Row | Column Family | Column Qualifier | Value |
-| --- | --- | --- | --- |
-| term | field | row | frequency of term as string if > 1 |
 
 **Example:**
 
@@ -20,7 +13,15 @@ Row from RawTwitterData:
 
 ```rowkeyX t:[] {text:"A tweet about #ApacheAccumulo and #ApacheFlink and", user:{name:"user1", screen_name:"u1scr",...},...}```
 
-leads to: 
+
+**Table: TermIndex**
+
+| Row | Column Family | Column Qualifier | Value |
+| --- | --- | --- | --- |
+| term | field | row | frequency of term as string if > 1 |
+
+
+**Example:**
 
 Rows in TermIndex:
 ```
@@ -35,4 +36,12 @@ user1 user:rowkeyX
 u1scr user:rowkeyX
 ```
 
-So a search for "apacheflink" with columnfamily "text" would return all rows (rowkeyX) with tweets containing "apacheflink".
+Currently we are working on writing into a third table called _TweetFrequency_. It will provide information about the tweet frequency per language and has the following schema:
+
+**Table: TweetFrequency**
+
+| Row | Column Family | Column Qualifier | Value |
+| --- | --- | --- | --- |
+| time | language | empty | tweet-count |
+   
+
