@@ -46,7 +46,10 @@ Currently we are working on writing into a third table called _TweetFrequency_. 
    
 
 Explanation of the entries:
+
 *time* is a String of format YYYYMMDDhhmm
+
 *language* contains the language-tag of the tweets
+
 *tweet-count* is an int-value which refers to the number of tweets of this language per window
 
