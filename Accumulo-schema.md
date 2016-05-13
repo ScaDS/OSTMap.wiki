@@ -1,6 +1,6 @@
 Currently all data is written into two tables: _RawTwitterData_ and _TermIndex_. 
 
-**Table: RawTwitterData**
+### Table: RawTwitterData
 
 | Row | Column Family | Column Qualifier | Value |
 | --- | --- | --- | --- |
@@ -16,7 +16,7 @@ Row from RawTwitterData:
 
 
 
-**Table: TermIndex**
+### Table: TermIndex
 
 | Row | Column Family | Column Qualifier | Value |
 | --- | --- | --- | --- |
@@ -38,13 +38,11 @@ user1 user:rowkeyX
 u1scr user:rowkeyX
 ```
 
+
+### Table: TweetFrequency
+
 Currently we are working on writing into a third table called _TweetFrequency_. It will provide information about the tweet frequency per language and has the following schema:
 
-
-
-
-
-**Table: TweetFrequency**
 
 | Row | Column Family | Column Qualifier | Value |
 | --- | --- | --- | --- |
@@ -69,3 +67,7 @@ now there are 5 new incoming english tweets during the next minute so it'll be:
 
                   201605051430    en    -     3       
                   201605051431    en    -     8       
+
+### Table GeoTemporalIndex
+
+...
