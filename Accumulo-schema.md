@@ -70,4 +70,10 @@ now there are 5 new incoming english tweets during the next minute so it'll be:
 
 ### Table GeoTemporalIndex
 
-...
+This table features a evenly split geospatial index per day. The mapsearch should use this index.
+Issues: #62 #63 #64 #65
+
+| Row | Column Family | Column Qualifier | Value |
+| --- | --- | --- | --- |
+| bytearray: spreading byte + day + geohash | timestamp | rowkey to RawTwitterData | lat+lon  |
+| 1b + 2b + 8b = 11b | 8b | 12b | 2x float -> 8b  |
