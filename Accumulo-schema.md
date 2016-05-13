@@ -75,10 +75,11 @@ Issues: #62 #63 #64 #65
 
 | Row | Column Family | Column Qualifier | Value |
 | --- | --- | --- | --- |
-| bytearray: spreading byte + day + geohash | timestamp | rowkey to RawTwitterData | lat+lon  |
-| 1b + 2b + 8b = 11b | 8b | 12b | 2x float -> 8b  |
+| bytearray: spreading byte + day + geohash | rowkey to RawTwitterData (timestamp+hash) | lat+lon  |  |
+| 1b + 2b + 8b = 11b | 8b + 4b = 12b | 2x 4b float = 8b | |
 
 
 * spreading byte: murmur_32 of original json string modulo 255
 * day: days since 1.1.1970 -> as short
 * geohash: 8 byte long string
+* rowkey to RawTwitterData is part of the key to prevent key collision and includes the complete tweet timestamp
