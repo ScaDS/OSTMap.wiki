@@ -1,5 +1,5 @@
 # Webservice - API Documentation
-This is the documentation of OSTMap's RESTful webservice.
+This is the documentation of OSTMap's webservice.
 
 ## Search tweets by token and fields
 ### Path: /api/tokensearch
