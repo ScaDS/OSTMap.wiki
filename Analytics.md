@@ -7,6 +7,11 @@
  - weight is number of mentions
  - visualize user graph for a given user with depth 3
 - for a given time range: calculate the number of tweets per user
+- cluster places w.r.t. their top X hash tags over a certain time range
+ - Do clusters change with time? Is there any temporal regularity?
+ - How do clusters depend on the number of the top hash tags?
+- Is it possible to predict top hash tags for a place, a user, a user group?
+ - Are there trend setters and trend followers? (among places and people)
 
 ## in-work
 - for each hashtag calculate the most used neighbours (#79)
