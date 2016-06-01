@@ -66,7 +66,7 @@ Explanation of the entries:
 now there are 5 new incoming english tweets during the next minute so it'll be:  
 
                   201605051430    en    -     3       
-                  201605051431    en    -     8       
+                  201605051431    en    -     5       
 
 ### Table GeoTemporalIndex
 
