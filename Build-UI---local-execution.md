@@ -5,7 +5,7 @@
 ## How To:
 1. Install [Node.js](https://nodejs.org/en/): https://nodejs.org/en/download/package-manager/
 2. <code>npm install -g bower</code>
-3. <code>cd $PROJECT_ROOT/site/</code>
+3. <code>cd $PROJECT_ROOT/rest_service/src/main/resources/static/</code>
 4. <code>bower install</code>
 
 ### Bower Dependencies 
